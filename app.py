@@ -8,7 +8,7 @@ from PIL import Image, ImageOps
 
 # 2. Load Trained CNN Model
 
-model = tf.keras.models.load_model("mnist_cnn.keras")
+model = tf.keras.models.load_model("mnist_CNN.keras")
 
 
 # 3. Create Web Application
